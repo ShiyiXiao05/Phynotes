@@ -86,11 +86,11 @@ B_{1n}=B_{2n}
 \]
 用磁化强度替换掉磁化电流:
 \[
-\oint_L \mathbf{B} \cdot \d \mathbf{l} = \mu_0\sum I_0+\mu_0 \oint_L M \cdot \d \mathbf{l}
+\oint_L \mathbf{B} \cdot \d \mathbf{l} = \mu_0\sum I_0+\mu_0 \oint_L \mathbf{M} \cdot \d \mathbf{l}
 \]
 两边同除$\mu_0$, 移项, 得到:
 \[
-\oint_L (\frac{\mb{B}}{\mu_0}-\mb{M}) = \sum I_0
+\oint_L \left(\frac{\mb{B}}{\mu_0}-\mb{M}\right) \cdot \d \mathbf{l} = \sum I_0
 \]
 
 于是我们引入:
@@ -161,21 +161,21 @@ I_2' = 2\pi R\alpha_2' = (\mu_r-1) I
 \section{磁介质的磁化规律和机理}
 对于电介质来说, 一般$\chi_e>0$. 但磁介质的情况较电介质更加复杂. 磁介质大致可以分类为顺磁质, 抗磁质和铁磁质三种. 对于顺磁质, $\chi_m>0$, 对于抗磁质,$\chi_m<0$.
 
-先来研究磁介质分子电流的微观机制. 我们考虑电子绕核做半径为$r$的圆周运动. 电子的角动量为
+先来研究磁介质分子电流的微观机制. 我们考虑电子绕核做半径为$r$的圆周运动. 取$\hat{\mathbf{k}}$沿轨道角动量方向, 则
 \[
-L=\mathbf{r}\times m\mathbf{v}=mvr\hat{k}
+\mathbf{L}=\mathbf{r}\times m\mathbf{v}=mvr\hat{\mathbf{k}}
 \]
-单位时间内通过轨道横截面的电量为电流, 其大小为:
+电子的电荷为$-e$ ($e>0$), 等效电流的大小为:
 \[
 I=\frac{ev}{2\pi r}
 \]
-于是因为轨道运动带来的磁矩为:
+电流方向与电子运动方向相反, 由右手定则可知轨道磁矩沿$-\hat{\mathbf{k}}$方向, 即
 \[
-\mathbf{m}_{orb} = I \cdot \pi r^2 -\hat{k} = \frac{1}{2}evr\hat{k}
+\mathbf{m}_{orb} = I\pi r^2(-\hat{\mathbf{k}}) = -\frac{1}{2}evr\hat{\mathbf{k}}
 \]
-于是电子的轨道磁矩可以写为:
+因此电子的轨道磁矩与轨道角动量方向相反:
 \[
-\mathbf{m}_{orb}=\frac{e}{2m}\mathbf{L}
+\mathbf{m}_{orb}=-\frac{e}{2m}\mathbf{L}
 \]
 一般我们定义磁矩与角动量的比值为旋磁比:
 \[
@@ -229,7 +229,7 @@ I=\frac{ev}{2\pi r}
 
 对于反向的情况, 也会发现$\Delta \omega$与$B$方向相同. 考虑到电子带负电, 得到:
 \[
-\Delta m = \frac{er^2}{2}\Delta \omega =-\frac{e^2r^2}{4m}B
+\Delta \mathbf{m}_{orb} = -\frac{er^2}{2}\Delta \bm{\omega} = -\frac{e^2r^2}{4m}\mathbf{B}
 \]
 新产生的磁矩与$B$的方向相反, 带来抗磁效应. 抗磁效应也会在撤去外电场后消失.
 
