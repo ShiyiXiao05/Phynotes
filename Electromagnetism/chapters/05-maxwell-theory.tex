@@ -159,7 +159,7 @@ Maxwell把$\iint_S(\partial\mb D/\partial t)\cdot\d\mb S$称为位移电流, $\p
 j_d = \v_0 \frac{\partial \mb{E}}{\partial t}+\frac{\partial \mb{P}}{\partial t}
 \]
 
-式子中的第一项与电场强度随时间的变化率有关, 即使在真空中也存在; 第二项是极化强度的变化引起, 而极化强度的变化正式分子内部的束缚电荷的微观运动所引起的. 事实上分子电流定向排列形成的磁化电流也是束缚电荷的微观运动所引起的. 传导电流、极化电流和磁化电流都可以产生磁场. 然而, 最基本的第一项完全由于电场变化产生, 与电荷的运动无关.
+式子中的第一项与电场强度随时间的变化率有关, 即使在真空中也存在; 第二项是极化强度的变化引起, 而极化强度的变化正是分子内部的束缚电荷的微观运动所引起的. 事实上分子电流定向排列形成的磁化电流也是束缚电荷的微观运动所引起的. 传导电流、极化电流和磁化电流都可以产生磁场. 然而, 最基本的第一项完全由于电场变化产生, 与电荷的运动无关.
 
 因此Maxwell的位移电流假设的实质是: 随时间变化的电场和电流会激发磁场. 而我们先前所做的涡旋电场假设, 其实质是随时间变化的磁场会激发电场. 这两个假设共同作用, 就暗含着电磁场会在空间中以波动形式传播的结论. 这正是Maxwell的第一个成功预言.
 
@@ -310,7 +310,7 @@ $\mb{E}_0,\; \mb{B}_0$都是常矢量.
 \[
 \mb{k} \times \mb{E}_0 = \mu_0\mu_r \omega \mb{H}_0
 \]
-注意到平面电磁波中$\mb{E}_0$与$\mb{E}$同向,$\mb{H}_0$与$\mb{H}$同向向.
+注意到平面电磁波中$\mb{E}_0$与$\mb{E}$同向,$\mb{H}_0$与$\mb{H}$同向.
 则由上面这个结果, 我们看出$\mb{k},\mb{E},\mb{H}$三者两两垂直.
 
 考虑到色散关系$\omega = vk$, 化简上式得到:
@@ -352,7 +352,7 @@ E_r &= B_r = E_\varphi = B_\theta  = 0.
   \item $\mb{E}$和$\mb{B}$相互垂直, 且$\mb{E}\times\mb{B}$总是沿着传播方向$\mb{k}$的;
   \item $\mb{E}$和$\mb{B}$之间没有相位差;
   \item $\frac{E}{B}=v$;
-  \item 振荡电偶极子在电磁波具有方向性, 在$\theta=\frac{\pi}{2}$方向上场强最大, 在$\theta = 0,\pi$方向上场强为$0$;
+  \item 振荡电偶极子辐射的电磁波具有方向性, 在$\theta=\frac{\pi}{2}$方向上场强最大, 在$\theta = 0,\pi$方向上场强为$0$;
   \item $E\propto \frac{1}{r}$,$E\propto \omega^2$,$B\propto \frac{1}{r}$,$B\propto \omega^2$
 \end{itemize}
 
@@ -504,7 +504,7 @@ E_0 = \frac{\sigma_0}{\v_0}\hat{y}
   \end{minipage}
 \end{figure}
 
-现在我们考察电容器在以$\v_0$的速度向右运动的参考系中的情况. 在该参考系中电容器板向左运动, 但电场仍然取下面的形式:
+现在我们考察电容器在以$v_0$的速度向右运动的参考系中的情况. 在该参考系中电容器板向左运动, 但电场仍然取下面的形式:
 \[
 E = \frac{\sigma}{\v_0}\hat{y}
 \]
@@ -513,7 +513,7 @@ E = \frac{\sigma}{\v_0}\hat{y}
 
 现在每个板上的总电荷保持不变, 宽度不变, 但是长度因为收缩效应而变小, 于是单位面积电荷增加了因子:
 \[
-\gamma_0 = \frac{1}{\sqrt{1-\frac{v^2}{c^2}}},\quad \sigma = \gamma_0\sigma_0
+\gamma_0 = \frac{1}{\sqrt{1-\frac{v_0^2}{c^2}}},\quad \sigma = \gamma_0\sigma_0
 \]
 于是:
 \[
@@ -588,13 +588,13 @@ E_y = \frac{\sigma}{\v_0}
 B_z = -\mu_0 \sigma v_0
 \]
 
-在第三个参考系 $\overline{S}$ 中---该参考系相对 $S_0$ 向右以速度 $v$ 运动, 场是
+在第三个参考系 $\overline{S}$ 中---该参考系相对 $S$ 向右以速度 $v$ 运动, 场是
 \begin{align*}
 \overline{\mathbf E}_y &= \frac{\overline{\sigma}}{\varepsilon_0}, \qquad
-\overline{\mathbf B}_z = -\mu_0 \overline{\sigma} v
+\overline{\mathbf B}_z = -\mu_0 \overline{\sigma} \overline v
 \end{align*}
 
-式中, $\overline v$ 是 $S$ 相对于 $S_0$ 的速度:
+式中, $\overline v$ 是 $\overline{S}$ 相对于 $S_0$ 的速度:
 \begin{align*}
 \overline v &= \frac{v + v_0}{1 + v v_0 / c^2},
 \qquad
@@ -611,7 +611,7 @@ $\overline{\mathbf E}$ 和 $\overline{\mathbf B}$:
 \begin{align*}
 \overline E_y &= \left(\frac{\overline{\gamma}}{\gamma_0}\right)\frac{\sigma}{\varepsilon_0},
 \qquad
-\overline B_z = -\left(\frac{\overline{\gamma}}{\gamma_0}\right)\mu_0 \sigma v
+\overline B_z = -\left(\frac{\overline{\gamma}}{\gamma_0}\right)\mu_0 \sigma \overline v
 \end{align*}
 
 通过简单的代数运算, 得到
@@ -644,7 +644,7 @@ c^2 = \frac{1}{\mu_0\v_0}
 \overline{E_z} = \gamma(E_z+vB_y)
 \]
 \[
-\overline{B_z} = \gamma(B_y+\frac{v}{c^2}E_z)
+\overline{B_y} = \gamma(B_y+\frac{v}{c^2}E_z)
 \]
 对于$x$分量我们已经证明了电场强度的$x$分量是不变的. 下面我们利用螺线管考察磁场的$x$分量.
 \insertfig{5-10.png}{由螺线管考察磁场}{0.5}
